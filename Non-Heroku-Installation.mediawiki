@@ -6,8 +6,8 @@ Now PWB can be installed with by running the following:
 
 Install into an existing Rails project by adding these lines in your applications's Gemfile:
 
- gem 'pwb', git: 'https://github.com/etewiah/property_web_builder', branch: 'master'<br>
- gem 'globalize', git: 'https://github.com/globalize/globalize'<br>
+ gem 'pwb', git: 'https://github.com/etewiah/property_web_builder', branch: 'master'
+ gem 'globalize', git: 'https://github.com/globalize/globalize'
  gem 'paloma', github: 'fredngo/paloma'
 
 Then execute:
