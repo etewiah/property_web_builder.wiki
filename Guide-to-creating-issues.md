@@ -13,3 +13,5 @@ Paste in any relevant code using proper Code Formatting.
 Take a screenshot of the issue and include it in the post.
 
 Click Submit New Issue and you are done! You will be automatically subscribed to notifications for any updates or future comments.
+
+PS - Don't make promises to contribute to the project if we help with an issue.  If you find the project useful just make a contribution (90% of people who make such promises don't honour them anyway) https://opencollective.com/property_web_builder
