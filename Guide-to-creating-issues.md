@@ -8,10 +8,8 @@ Describe the problem and provide steps so that a developer can try to replicate 
 
 When referencing other issues or pull requests, simply write #issue/pr-number.
 
-Paste in any relevant code using proper Code Formatting.
-
-Take a screenshot of the issue and include it in the post.
+Paste in any relevant code using proper Code Formatting - for logs and long outputs, please post these in a gist and link to the gist.
 
 Click Submit New Issue and you are done! You will be automatically subscribed to notifications for any updates or future comments.
 
-PS - Don't make promises to contribute to the project if we help with an issue.  If you find the project useful just make a contribution (90% of people who make such promises don't honour them anyway) https://opencollective.com/property_web_builder
+PS - If you find the project useful please consider making a contribution to support it:  https://opencollective.com/property_web_builder
