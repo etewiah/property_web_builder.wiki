@@ -6,17 +6,25 @@ So in the case of adding support for Romanian, I will need a "ro.yml" file there
 I will also need a translation of this file:
 https://github.com/etewiah/property_web_builder/blob/master/db/seeds/translations_en.rb
 
-There are 2 other files per local in the "config/locales" folder that for a few obscure languages may need to be translated as well.
-The first begins with "rails." and there is a version of that file for most languages here:
+### Devise and Rails framework translations:
+
+There are 2 other files per local in the "config/locales" folder that may need to be translated as well.
+The first begins with "rails." and the other with "devise.".
+
+These 2 files are for the texts that come with the Rails framework and the Devise gem.  For the first file there is a version of it for most languages here:
 https://github.com/svenfuchs/rails-i18n/tree/master/rails/locale
-The other begins with "devise." and translations for those can be found here:
+Translations for the second file can be found here:
 https://github.com/tigrish/devise-i18n/tree/master/rails/locales
 
-If the translations for those 2 files are not available at the locations I've mentioned above then I will need them to be translated too.
+If the translations for those 2 files are available at the locations I've mentioned above then simply copy them.  If not I will need them to be translated too.
+
+### Admin page translations:
 
 With translations for the above files available, I will be able to enable support for that language for the public pages of PropertyWebBuilder.  To add support in the admin pages there is one other file that will need translation:
 
 https://github.com/etewiah/property_web_builder/blob/master/config/locales/admin.en.yml
+
+### Example content:
 
 Finally, if you wish to contribute some example content in the new language this is the file that needs translation:
 
